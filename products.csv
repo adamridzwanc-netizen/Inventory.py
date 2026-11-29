@@ -1,0 +1,11 @@
+product_id,name,category,unit_price,quantity
+P001,Chocolate Cake,Cakes,45.0,10
+P002,Croissant,Pastries,6.5,25
+P003,Blueberry Muffin,Muffins,5.0,50
+P004,Garlic Bread,Bread,8.0,15
+P005,Chocolate Chip Cookie,Cookies,3.5,40
+P006,Strawberry Cheesecake,Cakes,55.0,8
+P007,Chicken Sausage Roll,Pastries,7.5,20
+P008,Butter Croissant,Pastries,5.5,30
+P009,White Bread,Bread,4.0,25
+P010,Brownies,Desserts,6.0,18
